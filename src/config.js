@@ -517,7 +517,7 @@ const config = {
 			"subtitle": "国家超算互联网",
 			"text": "国家超算互联网；API购买",
 			"url": "https://www.scnet.cn/ui/console/index.html#/llm/coding-plan",
-			"show": false
+			"show": true
 		},
 		{
 			"go": "🚀 前往",
@@ -643,6 +643,15 @@ const config = {
 			"subtitle": "免费域名",
 			"text": "可以获取三个免费域名并代理",
 			"url": "https://my.dnshe.com/",
+			"show": false
+		},
+		{
+			"go": "🚀 前往",
+			"img": "/img/xmkp/sunshine.jpg",
+			"title": "补天SRC",
+			"subtitle": "补天SRC",
+			"text": "补天——SRC漏洞提交平台",
+			"url": "https://www.butian.net/WhiteHat/Center",
 			"show": false
 		}
 	],
