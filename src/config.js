@@ -512,12 +512,12 @@ const config = {
 		},
 		{
 			"go": "🚀 前往",
-			"img": "/img/xmkp/sunshine.jpg",
+			"img": "https://tc.silas.cc.cd/file/log/1797298471021_zgcs.webp",
 			"title": "国家超算互联网",
 			"subtitle": "国家超算互联网",
 			"text": "国家超算互联网；API购买",
 			"url": "https://www.scnet.cn/ui/console/index.html#/llm/coding-plan",
-			"show": true
+			"show": false
 		},
 		{
 			"go": "🚀 前往",
@@ -593,7 +593,7 @@ const config = {
 		},
 		{
 			"go": "🚀 前往",
-			"img": "/img/xmkp/sunshine.jpg",
+			"img": "https://tc.silas.cc.cd/file/log/1797298405745_favicon.webp",
 			"title": "二次元图片壁纸",
 			"subtitle": "konachan",
 			"text": "二次元图片壁纸konachan",
@@ -647,7 +647,7 @@ const config = {
 		},
 		{
 			"go": "🚀 前往",
-			"img": "/img/xmkp/sunshine.jpg",
+			"img": "https://tc.silas.cc.cd/file/log/1797298140691_butian.webp",
 			"title": "补天SRC",
 			"subtitle": "补天SRC",
 			"text": "补天——SRC漏洞提交平台",
